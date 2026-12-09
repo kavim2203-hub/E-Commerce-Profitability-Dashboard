@@ -159,7 +159,7 @@ Analyzes:
   average order value.
 - Monitor fulfillment centers with weaker delivery performance.
 
-## 📷 Dashboard Screenshots
+##  Dashboard Screenshots
 
 Add screenshots of all four Power BI pages here.
 
